@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.0",
-    "notes":  "Teleporte: agora so no 1024x768, com 6 spots (Vermes Direita/Esquerda, Horizon Cooper 4067/4043) e o novo destino Pergaminho de Retorno. Dragon Field: novo Destrave na DF (engrenagem da DF, ligado por padrao, intervalo de 30 min em Configuracoes \u003e Dragon Field). Fada: Poeira/Resto de Oriharucon e Resto de Lactolerium deixam de ser protegidos (Poeira de Lactolerium continua).",
-    "url":  "https://github.com/hhernany/mw-releases/releases/download/v1.4.0/mw-1.4.0.exe",
-    "sha256":  "92ec2bf35a1f99d77b53218c730f4f3524861058d0a65eebb0950f7af12e85a4"
+    "version":  "1.5.0",
+    "notes":  "Fluxo completo da arminha de evento: farm no deserto, bau de Erion e troca no NPC Adventurer, rodando pelo INICIAR como as outras automacoes. Protecao extra para Folha de Mandragora e Pergaminho Selado na janela de confirmacao, refinacoes fora da whitelist (estavam segurando lixo e a Poeira de Oriharucon) e log de protecao/exclusao com a aba e o slot do item. Defaults de instalacao nova alinhados ao uso real.",
+    "url":  "https://github.com/hhernany/mw-releases/releases/download/v1.5.0/mw-1.5.0.exe",
+    "sha256":  "dc46dac55eeb7ec3033f62239a2042d913008f051376cce0d8a43dc052f52722"
 }
