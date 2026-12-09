@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.0",
-    "notes":  "Fluxo completo da arminha de evento: farm no deserto, bau de Erion e troca no NPC Adventurer, rodando pelo INICIAR como as outras automacoes. Protecao extra para Folha de Mandragora e Pergaminho Selado na janela de confirmacao, refinacoes fora da whitelist (estavam segurando lixo e a Poeira de Oriharucon) e log de protecao/exclusao com a aba e o slot do item. Defaults de instalacao nova alinhados ao uso real.",
-    "url":  "https://github.com/hhernany/mw-releases/releases/download/v1.5.0/mw-1.5.0.exe",
-    "sha256":  "dc46dac55eeb7ec3033f62239a2042d913008f051376cce0d8a43dc052f52722"
+    "version":  "1.5.1",
+    "notes":  "Barra de Mithril nunca mais e deletada pela Fada. A protecao tem duas camadas: pelo NOME (sempre com as duas palavras -- \u0027Mithril\u0027 sozinho nao entrou na lista, porque equipamento de lixo tambem tem essa palavra) e pelo TIPO/DESCRICAO do item (Material de Atualizacao / usado para atualizar o adicional), que vale quando o OCR estraga o nome. O item tambem entrou na lista de itens CRITICOS: se o nome aparecer na janela de confirmacao de exclusao, o bot cancela com ESC em vez de confirmar.",
+    "url":  "https://github.com/hhernany/mw-releases/releases/download/v1.5.1/mw-1.5.1.exe",
+    "sha256":  "746ec0d022e2913747645a93798db021540866bbbd4b8c7ccfaec2fa55c67cff"
 }
